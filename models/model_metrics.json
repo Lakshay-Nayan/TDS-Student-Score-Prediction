@@ -1,0 +1,119 @@
+{
+    "dataset": {
+        "total_records": 1500,
+        "training_records": 1200,
+        "testing_records": 300,
+        "data_type": "Synthetic dataset",
+        "features": [
+            "round1",
+            "round2",
+            "round1_attempted",
+            "round2_attempted"
+        ],
+        "targets": [
+            "round3",
+            "round4",
+            "round5"
+        ]
+    },
+    "regression": {
+        "Linear Regression": {
+            "round3": {
+                "MAE": 10.684134693322681,
+                "MSE": 541.6416641978394,
+                "RMSE": 23.273196260888607,
+                "R2": 0.20866483375016776
+            },
+            "round4": {
+                "MAE": 12.245407179231096,
+                "MSE": 532.2369805649967,
+                "RMSE": 23.070261822636446,
+                "R2": 0.19778587923160917
+            },
+            "round5": {
+                "MAE": 10.77519128148237,
+                "MSE": 408.4464079173081,
+                "RMSE": 20.21005709831885,
+                "R2": 0.18537004515107536
+            }
+        },
+        "Random Forest Regressor": {
+            "round3": {
+                "MAE": 11.658810717422314,
+                "MSE": 551.6628793620457,
+                "RMSE": 23.487504749590702,
+                "R2": 0.1940238995455642
+            },
+            "round4": {
+                "MAE": 13.407057696224905,
+                "MSE": 599.1471146890382,
+                "RMSE": 24.477481788146388,
+                "R2": 0.09693558814542236
+            },
+            "round5": {
+                "MAE": 11.79525816236639,
+                "MSE": 445.53582158653387,
+                "RMSE": 21.107719478582567,
+                "R2": 0.11139669932879681
+            }
+        }
+    },
+    "classification": {
+        "Decision Tree": {
+            "Accuracy": 0.8,
+            "Precision": 0.8154915198736408,
+            "Recall": 0.8,
+            "F1 Score": 0.7985167548500882,
+            "Confusion Matrix": [
+                [
+                    89,
+                    25,
+                    4
+                ],
+                [
+                    9,
+                    119,
+                    3
+                ],
+                [
+                    0,
+                    19,
+                    32
+                ]
+            ],
+            "Class Labels": [
+                "Low",
+                "Average",
+                "High"
+            ]
+        },
+        "Random Forest": {
+            "Accuracy": 0.7933333333333333,
+            "Precision": 0.8017962109575013,
+            "Recall": 0.7933333333333333,
+            "F1 Score": 0.7922164233374996,
+            "Confusion Matrix": [
+                [
+                    92,
+                    22,
+                    4
+                ],
+                [
+                    13,
+                    114,
+                    4
+                ],
+                [
+                    0,
+                    19,
+                    32
+                ]
+            ],
+            "Class Labels": [
+                "Low",
+                "Average",
+                "High"
+            ]
+        }
+    }
+}
