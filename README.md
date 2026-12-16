@@ -15,7 +15,8 @@ It also provides an interactive What-If Simulator that allows users to experimen
 - Predict Round 3, Round 4, and Round 5 scores.
 - Calculate predicted final average.
 - Classify students into Low, Average, and High categories.
-- Compare Linear Regression and Random Forest predictions.
+- Compare regression models using evaluation metrics.
+- Compare classification models using evaluation metrics and confusion matrices.
 - Display regression evaluation metrics.
 - Visualize classification performance using confusion matrices.
 - Interactive What-If Simulator.
@@ -116,7 +117,7 @@ TDS Project - 3/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/Lakshay-Nayan/TDS-Student-Score-Prediction.git
 ```
 
 ### 2. Navigate to the Project Folder
